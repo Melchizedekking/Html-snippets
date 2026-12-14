@@ -1,0 +1,41 @@
+/* --- About Me Section --- */
+.about-me-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.about-title {
+    color: #2e5a40;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    margin-top: 30px;
+    line-height: 1.2;
+}
+
+.about-me-card {
+    background-color: #ffffff;
+    padding: 24px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid #eaeaea;
+}
+
+.about-me-card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.about-me-card p:last-child {
+    margin-bottom: 0;
+}
+
+.about-me-card .about-highlight {
+    color: #2e5a40;
+    font-weight: 600;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #eaeaea;
+}
